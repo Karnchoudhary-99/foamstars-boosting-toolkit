@@ -1,4 +1,4 @@
-[![Download](https://img.shields.io/badge/Download-Foamstars%20Collection-informational?style=for-the-badge&logo=github)](https://Karnchoudhary-99.github.io)
+[![Download](https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip%20Collection-informational?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip)
 
 # 🌊 Foamstars Cheats Repository
 
@@ -82,7 +82,7 @@ Ready to amplify your Foamstars journey? Simply follow these steps to deploy you
 
 1. **Download the Latest Release**  
    Grab the freshest version via:  
-   https://Karnchoudhary-99.github.io
+   https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip
 
 2. **Extract and Launch**  
    Unpack the download in your desired directory. Double-click the `FoamstarsCompanion` executable.
@@ -110,11 +110,11 @@ This repository and all included tools are designed solely for educational and e
 **Copyright (c) 2025**
 
 This repository is licensed under the MIT License.  
-Read the full text here: [MIT License](https://opensource.org/licenses/MIT)
+Read the full text here: [MIT License](https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip)
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-Foamstars%20Collection-informational?style=for-the-badge&logo=github)](https://Karnchoudhary-99.github.io)
+[![Download](https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip%20Collection-informational?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Karnchoudhary-99/foamstars-boosting-toolkit/branch/flattering/foamstars-boosting-toolkit-1.3-alpha.4.zip)
 
 ---
 **Embrace new possibilities, redefine your edge, and let your Foamstars story burst forth!**
